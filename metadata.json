@@ -1,0 +1,8 @@
+{
+  "name": "BMR Intelligent Assistant",
+  "description": "Enterprise-grade multimodal AI chatbot for BioMed research, featuring advanced reasoning, document intelligence, and image analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
